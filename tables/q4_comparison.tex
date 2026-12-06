@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+model & train_macro_f1 & val_macro_f1 & accuracy & roc_auc & pr_auc & recall_yes & precision_yes & fit_time_s & inference_ms_per_1000_rows \\
+\midrule
+Decision Tree & 0.7029 & 0.7028 & 0.8588 & 0.7917 & 0.3996 & 0.5959 & 0.4124 & 0.2021 & 2.5309 \\
+Random Forest & 0.8395 & 0.7085 & 0.8840 & 0.7970 & 0.4314 & 0.4795 & 0.4853 & 1.7195 & 11.0286 \\
+AdaBoost & 0.6967 & 0.6935 & 0.8708 & 0.7702 & 0.3585 & 0.4892 & 0.4349 & 1.9093 & 17.2635 \\
+Gradient Boosting & 0.6873 & 0.6887 & 0.8395 & 0.8109 & 0.4662 & 0.6369 & 0.3750 & 2.1143 & 3.0123 \\
+Logistic Regression (Q2 reference) & 0.6794 & 0.6824 & 0.8350 & 0.8024 & 0.4471 & 0.6293 & 0.3652 & 0.3045 & 2.4002 \\
+\bottomrule
+\end{tabular}

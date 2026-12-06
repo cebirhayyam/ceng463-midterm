@@ -1,0 +1,16 @@
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+setting & accuracy & balanced_accuracy & macro_f1 & recall_no & recall_yes & precision_yes & pr_auc & FP & FN \\
+\midrule
+Dummy (majority) & 0.8873 & 0.5000 & 0.4701 & 1.0000 & 0.0000 & 0.0000 & 0.1127 & 0 & 928 \\
+LogReg, no intervention & 0.9020 & 0.6089 & 0.6468 & 0.9873 & 0.2306 & 0.6971 & 0.4519 & 93 & 714 \\
+LogReg, class_weight=balanced & 0.8350 & 0.7452 & 0.6824 & 0.8611 & 0.6293 & 0.3652 & 0.4471 & 1015 & 344 \\
+LogReg, undersampling (train only) & 0.8304 & 0.7440 & 0.6781 & 0.8555 & 0.6325 & 0.3573 & 0.4435 & 1056 & 341 \\
+NB Gaussian, no intervention & 0.8543 & 0.6785 & 0.6640 & 0.9054 & 0.4515 & 0.3775 & 0.3459 & 691 & 509 \\
+NB Gaussian, undersampling & 0.8273 & 0.6990 & 0.6546 & 0.8647 & 0.5334 & 0.3336 & 0.3463 & 989 & 433 \\
+NB Bernoulli, no intervention & 0.8114 & 0.7300 & 0.6573 & 0.8351 & 0.6250 & 0.3249 & 0.4011 & 1205 & 348 \\
+NB Bernoulli, undersampling & 0.7700 & 0.7288 & 0.6281 & 0.7820 & 0.6756 & 0.2824 & 0.4026 & 1593 & 301 \\
+k-NN, no intervention & 0.8905 & 0.6269 & 0.6555 & 0.9672 & 0.2866 & 0.5257 & 0.3153 & 240 & 662 \\
+k-NN, undersampling & 0.7220 & 0.7079 & 0.5906 & 0.7262 & 0.6897 & 0.2423 & 0.3073 & 2001 & 288 \\
+\bottomrule
+\end{tabular}

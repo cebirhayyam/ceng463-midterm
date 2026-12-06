@@ -1,0 +1,4 @@
+partition,n,pct_of_data,pct_class_no,pct_class_yes
+train,24705,60.0,88.735,11.265
+val,8235,20.0,88.731,11.269
+test,8236,20.0,88.732,11.268

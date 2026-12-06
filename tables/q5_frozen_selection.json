@@ -1,0 +1,81 @@
+{
+  "selected_model": "dt",
+  "selected_label": "Decision Tree",
+  "selection_rule": "highest weighted sum of min-max normalised criteria under the 'weights' below; computed from train-CV, validation and timing only",
+  "weights": {
+    "performance": 0.4,
+    "robustness": 0.2,
+    "interpretability": 0.15,
+    "cost": 0.15,
+    "complexity": 0.1
+  },
+  "qualitative_scores": {
+    "logreg": {
+      "interpretability": 5,
+      "complexity": 5
+    },
+    "nb_gauss": {
+      "interpretability": 4,
+      "complexity": 5
+    },
+    "dt": {
+      "interpretability": 4,
+      "complexity": 4
+    },
+    "rf": {
+      "interpretability": 2,
+      "complexity": 3
+    },
+    "ada": {
+      "interpretability": 3,
+      "complexity": 3
+    },
+    "gb": {
+      "interpretability": 2,
+      "complexity": 2
+    }
+  },
+  "candidates": [
+    "logreg",
+    "nb_gauss",
+    "dt",
+    "rf",
+    "ada",
+    "gb"
+  ],
+  "hyperparameters": {
+    "logreg": {
+      "model__C": 10,
+      "model__class_weight": "balanced"
+    },
+    "nb_gauss": {
+      "model__var_smoothing": 0.001
+    },
+    "dt": {
+      "model__ccp_alpha": 0.001,
+      "model__class_weight": "balanced",
+      "model__criterion": "gini",
+      "model__max_depth": 7,
+      "model__min_samples_leaf": 1
+    },
+    "rf": {
+      "model__class_weight": "balanced_subsample",
+      "model__max_depth": 16,
+      "model__max_features": "sqrt"
+    },
+    "ada": {
+      "n_estimators": 75,
+      "learning_rate": 0.1,
+      "max_depth": 1,
+      "balanced": true
+    },
+    "gb": {
+      "n_estimators": 75,
+      "learning_rate": 0.3,
+      "max_depth": 2,
+      "balanced": true
+    }
+  },
+  "split_seed": 42,
+  "quick_run": false
+}

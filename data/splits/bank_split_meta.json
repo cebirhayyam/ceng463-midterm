@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "stratified": true,
+  "test_size": 0.2,
+  "val_size": 0.2,
+  "dropped_exact_duplicates": true,
+  "sizes": {
+    "train": 24705,
+    "val": 8235,
+    "test": 8236
+  },
+  "n_rows_raw": 41188,
+  "n_exact_duplicate_rows": 12,
+  "n_feature_duplicates_with_conflicting_label": 0,
+  "n_rows_after_dedup": 41176
+}

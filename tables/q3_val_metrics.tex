@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrrrrl}
+\toprule
+model & cv_rmsle & cv_rmsle_std & MAE_usd & MedAE_usd & RMSE_usd & R2 & RMSLE & MAPE_pct & best_params \\
+\midrule
+Dummy (mean of log price) & 0.3995 & 0.0348 & 53761.3500 & 39000.0000 & 74969.1303 & -0.0300 & 0.3850 & 31.5577 & {} \\
+OLS & 0.1980 & 0.0688 & 17686.5486 & 11310.5618 & 31164.0622 & 0.8220 & 0.1762 & 10.2912 & {} \\
+Ridge & 0.1620 & 0.0565 & 15249.7335 & 10479.1200 & 22294.3187 & 0.9089 & 0.1210 & 8.9156 & {'alpha': np.float64(31.622776601683793)} \\
+Lasso & 0.1524 & 0.0608 & 14088.3150 & 9042.4018 & 24321.3057 & 0.8916 & 0.1270 & 8.1332 & {'alpha': np.float64(0.0003831186849557289)} \\
+Random Forest & 0.1506 & 0.0189 & 16091.0158 & 10941.6176 & 24275.7712 & 0.8920 & 0.1280 & 9.2573 & {'max_features': 0.3, 'min_samples_leaf': 1} \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,41 @@
+% Experimental protocol diagram (Q1-e). Include in the report with:
+%   \input{protocol_diagram.tex}
+% Needs in the preamble:  \usepackage{tikz}  \usetikzlibrary{positioning,arrows.meta,shapes.geometric}
+% Edit the numbers (sizes, folds, grids) so that they match what you actually ran.
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[
+  node distance=7mm and 9mm,
+  box/.style={draw, rounded corners, align=center, minimum height=9mm, text width=3.3cm, font=\small},
+  dev/.style={box, fill=blue!8},
+  fin/.style={box, fill=green!12},
+  bad/.style={box, fill=red!10, dashed},
+  arr/.style={-{Stealth[length=2mm]}, thick}]
+  \node[box] (raw) {Raw data\\(41{,}188 rows)};
+  \node[box, right=of raw] (dedup) {Drop exact duplicates\\(12 rows)};
+  \node[box, right=of dedup] (split) {Stratified split\\seed 42, 60/20/20};
+
+  \node[dev, below=12mm of dedup] (train) {Train (24{,}705)\\fit everything here};
+  \node[dev, left=of train] (val) {Validation (8{,}235)\\tuning, error analysis,\\robustness, bootstrap};
+  \node[fin, right=of train] (test) {Test (8{,}236)\\\textbf{locked}, used once};
+
+  \node[dev, below=of train] (pipe) {Pipeline inside every CV fold:\\impute $\rightarrow$ scale/encode\\$\rightarrow$ (select) $\rightarrow$ model};
+  \node[dev, below=of pipe] (tune) {Hyperparameter search\\(CV on train / score on val)};
+  \node[box, below=of tune] (freeze) {Freeze models and\\selection rule};
+  \node[fin, below=of freeze] (final) {Single final evaluation\\on test (Q5-e)};
+
+  \draw[arr] (raw) -- (dedup);
+  \draw[arr] (dedup) -- (split);
+  \draw[arr] (split.south) -- ++(0,-5mm) -| (train.north);
+  \draw[arr] (split.south) -- ++(0,-5mm) -| (val.north);
+  \draw[arr] (split.south) -- ++(0,-5mm) -| (test.north);
+  \draw[arr] (train) -- (pipe);
+  \draw[arr] (pipe) -- (tune);
+  \draw[arr] (val) |- (tune);
+  \draw[arr] (tune) -- (freeze);
+  \draw[arr] (freeze) -- (final);
+  \draw[arr, dashed] (test) |- (final);
+\end{tikzpicture}
+\caption{Experimental protocol. Blue: development data; green: test data, touched only at the end.}
+\label{fig:protocol}
+\end{figure}

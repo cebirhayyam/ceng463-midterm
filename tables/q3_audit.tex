@@ -1,0 +1,86 @@
+\begin{tabular}{lllrrrrlrrrrl}
+\toprule
+column & role & type & n_nan & n_unknown_token & pct_missing_total & n_unique & top_value & top_value_pct & min & max & n_iqr_outliers & note \\
+\midrule
+MSSubClass & feature & numeric & 0 & 0 & 0.00 & 15 & 20 & 36.71 & 20.00 & 190.00 & 103.00 & integer code of a category -> treated as categorical \\
+MSZoning & feature & categorical & 0 & 0 & 0.00 & 5 & RL & 78.84 & NaN & NaN & NaN &  \\
+LotFrontage & feature & numeric & 259 & 0 & 17.74 & 110 & NaN & 17.74 & 21.00 & 313.00 & 88.00 & real missing values (imputed in pipeline) \\
+LotArea & feature & numeric & 0 & 0 & 0.00 & 1073 & 7200 & 1.71 & 1300.00 & 215245.00 & 69.00 &  \\
+Street & feature & categorical & 0 & 0 & 0.00 & 2 & Pave & 99.59 & NaN & NaN & NaN &  \\
+Alley & feature & categorical & 1369 & 0 & 93.77 & 2 & NaN & 93.77 & NaN & NaN & NaN & NaN = feature absent (data_description) -> recoded 'None' \\
+LotShape & feature & categorical & 0 & 0 & 0.00 & 4 & Reg & 63.36 & NaN & NaN & NaN &  \\
+LandContour & feature & categorical & 0 & 0 & 0.00 & 4 & Lvl & 89.79 & NaN & NaN & NaN &  \\
+Utilities & feature & categorical & 0 & 0 & 0.00 & 2 & AllPub & 99.93 & NaN & NaN & NaN &  \\
+LotConfig & feature & categorical & 0 & 0 & 0.00 & 5 & Inside & 72.05 & NaN & NaN & NaN &  \\
+LandSlope & feature & categorical & 0 & 0 & 0.00 & 3 & Gtl & 94.66 & NaN & NaN & NaN &  \\
+Neighborhood & feature & categorical & 0 & 0 & 0.00 & 25 & NAmes & 15.41 & NaN & NaN & NaN &  \\
+Condition1 & feature & categorical & 0 & 0 & 0.00 & 9 & Norm & 86.30 & NaN & NaN & NaN &  \\
+Condition2 & feature & categorical & 0 & 0 & 0.00 & 8 & Norm & 98.97 & NaN & NaN & NaN &  \\
+BldgType & feature & categorical & 0 & 0 & 0.00 & 5 & 1Fam & 83.56 & NaN & NaN & NaN &  \\
+HouseStyle & feature & categorical & 0 & 0 & 0.00 & 8 & 1Story & 49.73 & NaN & NaN & NaN &  \\
+OverallQual & feature & numeric & 0 & 0 & 0.00 & 10 & 5 & 27.19 & 1.00 & 10.00 & 2.00 &  \\
+OverallCond & feature & numeric & 0 & 0 & 0.00 & 9 & 5 & 56.23 & 1.00 & 9.00 & 125.00 &  \\
+YearBuilt & feature & numeric & 0 & 0 & 0.00 & 112 & 2006 & 4.59 & 1872.00 & 2010.00 & 7.00 &  \\
+YearRemodAdd & feature & numeric & 0 & 0 & 0.00 & 61 & 1950 & 12.19 & 1950.00 & 2010.00 & 0.00 &  \\
+RoofStyle & feature & categorical & 0 & 0 & 0.00 & 6 & Gable & 78.15 & NaN & NaN & NaN &  \\
+RoofMatl & feature & categorical & 0 & 0 & 0.00 & 8 & CompShg & 98.22 & NaN & NaN & NaN &  \\
+Exterior1st & feature & categorical & 0 & 0 & 0.00 & 15 & VinylSd & 35.27 & NaN & NaN & NaN &  \\
+Exterior2nd & feature & categorical & 0 & 0 & 0.00 & 16 & VinylSd & 34.52 & NaN & NaN & NaN &  \\
+MasVnrType & feature & categorical & 8 & 0 & 0.55 & 4 & None & 59.18 & NaN & NaN & NaN &  \\
+MasVnrArea & feature & numeric & 8 & 0 & 0.55 & 327 & 0.00 & 58.97 & 0.00 & 1600.00 & 96.00 & real missing values (imputed in pipeline) \\
+ExterQual & feature & categorical & 0 & 0 & 0.00 & 4 & TA & 62.05 & NaN & NaN & NaN &  \\
+ExterCond & feature & categorical & 0 & 0 & 0.00 & 5 & TA & 87.81 & NaN & NaN & NaN &  \\
+Foundation & feature & categorical & 0 & 0 & 0.00 & 6 & PConc & 44.32 & NaN & NaN & NaN &  \\
+BsmtQual & feature & categorical & 37 & 0 & 2.53 & 4 & TA & 44.45 & NaN & NaN & NaN & NaN = feature absent (data_description) -> recoded 'None' \\
+BsmtCond & feature & categorical & 37 & 0 & 2.53 & 4 & TA & 89.79 & NaN & NaN & NaN & NaN = feature absent (data_description) -> recoded 'None' \\
+BsmtExposure & feature & categorical & 38 & 0 & 2.60 & 4 & No & 65.27 & NaN & NaN & NaN & NaN = feature absent (data_description) -> recoded 'None' \\
+BsmtFinType1 & feature & categorical & 37 & 0 & 2.53 & 6 & Unf & 29.45 & NaN & NaN & NaN & NaN = feature absent (data_description) -> recoded 'None' \\
+BsmtFinSF1 & feature & numeric & 0 & 0 & 0.00 & 637 & 0 & 31.99 & 0.00 & 5644.00 & 7.00 &  \\
+BsmtFinType2 & feature & categorical & 38 & 0 & 2.60 & 6 & Unf & 86.03 & NaN & NaN & NaN & NaN = feature absent (data_description) -> recoded 'None' \\
+BsmtFinSF2 & feature & numeric & 0 & 0 & 0.00 & 144 & 0 & 88.56 & 0.00 & 1474.00 & 167.00 &  \\
+BsmtUnfSF & feature & numeric & 0 & 0 & 0.00 & 780 & 0 & 8.08 & 0.00 & 2336.00 & 29.00 &  \\
+TotalBsmtSF & feature & numeric & 0 & 0 & 0.00 & 721 & 0 & 2.53 & 0.00 & 6110.00 & 61.00 &  \\
+Heating & feature & categorical & 0 & 0 & 0.00 & 6 & GasA & 97.81 & NaN & NaN & NaN &  \\
+HeatingQC & feature & categorical & 0 & 0 & 0.00 & 5 & Ex & 50.75 & NaN & NaN & NaN &  \\
+CentralAir & feature & categorical & 0 & 0 & 0.00 & 2 & Y & 93.49 & NaN & NaN & NaN &  \\
+Electrical & feature & categorical & 1 & 0 & 0.07 & 5 & SBrkr & 91.37 & NaN & NaN & NaN & 1 real missing value (mode-imputed) \\
+1stFlrSF & feature & numeric & 0 & 0 & 0.00 & 753 & 864 & 1.71 & 334.00 & 4692.00 & 20.00 &  \\
+2ndFlrSF & feature & numeric & 0 & 0 & 0.00 & 417 & 0 & 56.78 & 0.00 & 2065.00 & 2.00 &  \\
+LowQualFinSF & feature & numeric & 0 & 0 & 0.00 & 24 & 0 & 98.22 & 0.00 & 572.00 & 26.00 &  \\
+GrLivArea & feature & numeric & 0 & 0 & 0.00 & 861 & 864 & 1.51 & 334.00 & 5642.00 & 31.00 &  \\
+BsmtFullBath & feature & numeric & 0 & 0 & 0.00 & 4 & 0 & 58.63 & 0.00 & 3.00 & 1.00 &  \\
+BsmtHalfBath & feature & numeric & 0 & 0 & 0.00 & 3 & 0 & 94.38 & 0.00 & 2.00 & 82.00 &  \\
+FullBath & feature & numeric & 0 & 0 & 0.00 & 4 & 2 & 52.60 & 0.00 & 3.00 & 0.00 &  \\
+HalfBath & feature & numeric & 0 & 0 & 0.00 & 3 & 0 & 62.53 & 0.00 & 2.00 & 0.00 &  \\
+BedroomAbvGr & feature & numeric & 0 & 0 & 0.00 & 8 & 3 & 55.07 & 0.00 & 8.00 & 35.00 &  \\
+KitchenAbvGr & feature & numeric & 0 & 0 & 0.00 & 4 & 1 & 95.34 & 0.00 & 3.00 & 68.00 &  \\
+KitchenQual & feature & categorical & 0 & 0 & 0.00 & 4 & TA & 50.34 & NaN & NaN & NaN &  \\
+TotRmsAbvGrd & feature & numeric & 0 & 0 & 0.00 & 12 & 6 & 27.53 & 2.00 & 14.00 & 30.00 &  \\
+Functional & feature & categorical & 0 & 0 & 0.00 & 7 & Typ & 93.15 & NaN & NaN & NaN &  \\
+Fireplaces & feature & numeric & 0 & 0 & 0.00 & 4 & 0 & 47.26 & 0.00 & 3.00 & 5.00 &  \\
+FireplaceQu & feature & categorical & 690 & 0 & 47.26 & 5 & NaN & 47.26 & NaN & NaN & NaN & NaN = feature absent (data_description) -> recoded 'None' \\
+GarageType & feature & categorical & 81 & 0 & 5.55 & 6 & Attchd & 59.59 & NaN & NaN & NaN & NaN = feature absent (data_description) -> recoded 'None' \\
+GarageYrBlt & feature & numeric & 81 & 0 & 5.55 & 97 & NaN & 5.55 & 1900.00 & 2010.00 & 0.00 & NaN = no garage; median-imputed + missing-indicator \\
+GarageFinish & feature & categorical & 81 & 0 & 5.55 & 3 & Unf & 41.44 & NaN & NaN & NaN & NaN = feature absent (data_description) -> recoded 'None' \\
+GarageCars & feature & numeric & 0 & 0 & 0.00 & 5 & 2 & 56.44 & 0.00 & 4.00 & 5.00 &  \\
+GarageArea & feature & numeric & 0 & 0 & 0.00 & 441 & 0 & 5.55 & 0.00 & 1418.00 & 21.00 &  \\
+GarageQual & feature & categorical & 81 & 0 & 5.55 & 5 & TA & 89.79 & NaN & NaN & NaN & NaN = feature absent (data_description) -> recoded 'None' \\
+GarageCond & feature & categorical & 81 & 0 & 5.55 & 5 & TA & 90.82 & NaN & NaN & NaN & NaN = feature absent (data_description) -> recoded 'None' \\
+PavedDrive & feature & categorical & 0 & 0 & 0.00 & 3 & Y & 91.78 & NaN & NaN & NaN &  \\
+WoodDeckSF & feature & numeric & 0 & 0 & 0.00 & 274 & 0 & 52.12 & 0.00 & 857.00 & 32.00 &  \\
+OpenPorchSF & feature & numeric & 0 & 0 & 0.00 & 202 & 0 & 44.93 & 0.00 & 547.00 & 77.00 &  \\
+EnclosedPorch & feature & numeric & 0 & 0 & 0.00 & 120 & 0 & 85.75 & 0.00 & 552.00 & 208.00 &  \\
+3SsnPorch & feature & numeric & 0 & 0 & 0.00 & 20 & 0 & 98.36 & 0.00 & 508.00 & 24.00 &  \\
+ScreenPorch & feature & numeric & 0 & 0 & 0.00 & 76 & 0 & 92.05 & 0.00 & 480.00 & 116.00 &  \\
+PoolArea & feature & numeric & 0 & 0 & 0.00 & 8 & 0 & 99.52 & 0.00 & 738.00 & 7.00 &  \\
+PoolQC & feature & categorical & 1453 & 0 & 99.52 & 3 & NaN & 99.52 & NaN & NaN & NaN & NaN = feature absent (data_description) -> recoded 'None' \\
+Fence & feature & categorical & 1179 & 0 & 80.75 & 4 & NaN & 80.75 & NaN & NaN & NaN & NaN = feature absent (data_description) -> recoded 'None' \\
+MiscFeature & feature & categorical & 1406 & 0 & 96.30 & 4 & NaN & 96.30 & NaN & NaN & NaN & NaN = feature absent (data_description) -> recoded 'None' \\
+MiscVal & feature & numeric & 0 & 0 & 0.00 & 21 & 0 & 96.44 & 0.00 & 15500.00 & 52.00 &  \\
+MoSold & feature & numeric & 0 & 0 & 0.00 & 12 & 6 & 17.33 & 1.00 & 12.00 & 0.00 &  \\
+YrSold & feature & numeric & 0 & 0 & 0.00 & 5 & 2009 & 23.15 & 2006.00 & 2010.00 & 0.00 &  \\
+SaleType & feature & categorical & 0 & 0 & 0.00 & 9 & WD & 86.78 & NaN & NaN & NaN &  \\
+SaleCondition & feature & categorical & 0 & 0 & 0.00 & 6 & Normal & 82.05 & NaN & NaN & NaN &  \\
+SalePrice & target & numeric & 0 & 0 & 0.00 & 663 & 140000 & 1.37 & 34900.00 & 755000.00 & 61.00 & target; right-skewed -> log1p \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrrrrrrrrrrrrrl}
+\toprule
+model & cv_macro_f1 & cv_macro_f1_std & accuracy & balanced_accuracy & macro_f1 & roc_auc & pr_auc & precision_no & recall_no & f1_no & precision_yes & recall_yes & f1_yes & TN & FP & FN & TP & best_params \\
+\midrule
+Dummy (majority) & 0.4702 & 0.0000 & 0.8873 & 0.5000 & 0.4701 & 0.5000 & 0.1127 & 0.8873 & 1.0000 & 0.9403 & 0.0000 & 0.0000 & 0.0000 & 7307 & 0 & 928 & 0 & {} \\
+Logistic Regression & 0.6779 & 0.0137 & 0.8350 & 0.7452 & 0.6824 & 0.8024 & 0.4471 & 0.9482 & 0.8611 & 0.9025 & 0.3652 & 0.6293 & 0.4622 & 6292 & 1015 & 344 & 584 & {"model__C": 10, "model__class_weight": "balanced"} \\
+Naive Bayes (Gaussian) & 0.6730 & 0.0094 & 0.8543 & 0.6785 & 0.6640 & 0.7731 & 0.3459 & 0.9286 & 0.9054 & 0.9169 & 0.3775 & 0.4515 & 0.4112 & 6616 & 691 & 509 & 419 & {"model__var_smoothing": 0.001} \\
+Naive Bayes (Bernoulli, binned) & 0.6579 & 0.0099 & 0.8114 & 0.7300 & 0.6573 & 0.7869 & 0.4011 & 0.9460 & 0.8351 & 0.8871 & 0.3249 & 0.6250 & 0.4276 & 6102 & 1205 & 348 & 580 & {"model__alpha": 0.001, "prep__num__bin__n_bins": 20} \\
+k-NN & 0.6540 & 0.0082 & 0.8905 & 0.6269 & 0.6555 & 0.7250 & 0.3153 & 0.9143 & 0.9672 & 0.9400 & 0.5257 & 0.2866 & 0.3710 & 7067 & 240 & 662 & 266 & {"model__n_neighbors": 5, "model__weights": "uniform"} \\
+\bottomrule
+\end{tabular}

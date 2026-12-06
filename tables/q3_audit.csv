@@ -1,0 +1,81 @@
+column,role,type,n_nan,n_unknown_token,pct_missing_total,n_unique,top_value,top_value_pct,min,max,n_iqr_outliers,note
+MSSubClass,feature,numeric,0,0,0.0,15,20,36.71,20.0,190.0,103.0,integer code of a category -> treated as categorical
+MSZoning,feature,categorical,0,0,0.0,5,RL,78.84,,,,
+LotFrontage,feature,numeric,259,0,17.74,110,,17.74,21.0,313.0,88.0,real missing values (imputed in pipeline)
+LotArea,feature,numeric,0,0,0.0,1073,7200,1.71,1300.0,215245.0,69.0,
+Street,feature,categorical,0,0,0.0,2,Pave,99.59,,,,
+Alley,feature,categorical,1369,0,93.77,2,,93.77,,,,NaN = feature absent (data_description) -> recoded 'None'
+LotShape,feature,categorical,0,0,0.0,4,Reg,63.36,,,,
+LandContour,feature,categorical,0,0,0.0,4,Lvl,89.79,,,,
+Utilities,feature,categorical,0,0,0.0,2,AllPub,99.93,,,,
+LotConfig,feature,categorical,0,0,0.0,5,Inside,72.05,,,,
+LandSlope,feature,categorical,0,0,0.0,3,Gtl,94.66,,,,
+Neighborhood,feature,categorical,0,0,0.0,25,NAmes,15.41,,,,
+Condition1,feature,categorical,0,0,0.0,9,Norm,86.3,,,,
+Condition2,feature,categorical,0,0,0.0,8,Norm,98.97,,,,
+BldgType,feature,categorical,0,0,0.0,5,1Fam,83.56,,,,
+HouseStyle,feature,categorical,0,0,0.0,8,1Story,49.73,,,,
+OverallQual,feature,numeric,0,0,0.0,10,5,27.19,1.0,10.0,2.0,
+OverallCond,feature,numeric,0,0,0.0,9,5,56.23,1.0,9.0,125.0,
+YearBuilt,feature,numeric,0,0,0.0,112,2006,4.59,1872.0,2010.0,7.0,
+YearRemodAdd,feature,numeric,0,0,0.0,61,1950,12.19,1950.0,2010.0,0.0,
+RoofStyle,feature,categorical,0,0,0.0,6,Gable,78.15,,,,
+RoofMatl,feature,categorical,0,0,0.0,8,CompShg,98.22,,,,
+Exterior1st,feature,categorical,0,0,0.0,15,VinylSd,35.27,,,,
+Exterior2nd,feature,categorical,0,0,0.0,16,VinylSd,34.52,,,,
+MasVnrType,feature,categorical,8,0,0.55,4,None,59.18,,,,
+MasVnrArea,feature,numeric,8,0,0.55,327,0.0,58.97,0.0,1600.0,96.0,real missing values (imputed in pipeline)
+ExterQual,feature,categorical,0,0,0.0,4,TA,62.05,,,,
+ExterCond,feature,categorical,0,0,0.0,5,TA,87.81,,,,
+Foundation,feature,categorical,0,0,0.0,6,PConc,44.32,,,,
+BsmtQual,feature,categorical,37,0,2.53,4,TA,44.45,,,,NaN = feature absent (data_description) -> recoded 'None'
+BsmtCond,feature,categorical,37,0,2.53,4,TA,89.79,,,,NaN = feature absent (data_description) -> recoded 'None'
+BsmtExposure,feature,categorical,38,0,2.6,4,No,65.27,,,,NaN = feature absent (data_description) -> recoded 'None'
+BsmtFinType1,feature,categorical,37,0,2.53,6,Unf,29.45,,,,NaN = feature absent (data_description) -> recoded 'None'
+BsmtFinSF1,feature,numeric,0,0,0.0,637,0,31.99,0.0,5644.0,7.0,
+BsmtFinType2,feature,categorical,38,0,2.6,6,Unf,86.03,,,,NaN = feature absent (data_description) -> recoded 'None'
+BsmtFinSF2,feature,numeric,0,0,0.0,144,0,88.56,0.0,1474.0,167.0,
+BsmtUnfSF,feature,numeric,0,0,0.0,780,0,8.08,0.0,2336.0,29.0,
+TotalBsmtSF,feature,numeric,0,0,0.0,721,0,2.53,0.0,6110.0,61.0,
+Heating,feature,categorical,0,0,0.0,6,GasA,97.81,,,,
+HeatingQC,feature,categorical,0,0,0.0,5,Ex,50.75,,,,
+CentralAir,feature,categorical,0,0,0.0,2,Y,93.49,,,,
+Electrical,feature,categorical,1,0,0.07,5,SBrkr,91.37,,,,1 real missing value (mode-imputed)
+1stFlrSF,feature,numeric,0,0,0.0,753,864,1.71,334.0,4692.0,20.0,
+2ndFlrSF,feature,numeric,0,0,0.0,417,0,56.78,0.0,2065.0,2.0,
+LowQualFinSF,feature,numeric,0,0,0.0,24,0,98.22,0.0,572.0,26.0,
+GrLivArea,feature,numeric,0,0,0.0,861,864,1.51,334.0,5642.0,31.0,
+BsmtFullBath,feature,numeric,0,0,0.0,4,0,58.63,0.0,3.0,1.0,
+BsmtHalfBath,feature,numeric,0,0,0.0,3,0,94.38,0.0,2.0,82.0,
+FullBath,feature,numeric,0,0,0.0,4,2,52.6,0.0,3.0,0.0,
+HalfBath,feature,numeric,0,0,0.0,3,0,62.53,0.0,2.0,0.0,
+BedroomAbvGr,feature,numeric,0,0,0.0,8,3,55.07,0.0,8.0,35.0,
+KitchenAbvGr,feature,numeric,0,0,0.0,4,1,95.34,0.0,3.0,68.0,
+KitchenQual,feature,categorical,0,0,0.0,4,TA,50.34,,,,
+TotRmsAbvGrd,feature,numeric,0,0,0.0,12,6,27.53,2.0,14.0,30.0,
+Functional,feature,categorical,0,0,0.0,7,Typ,93.15,,,,
+Fireplaces,feature,numeric,0,0,0.0,4,0,47.26,0.0,3.0,5.0,
+FireplaceQu,feature,categorical,690,0,47.26,5,,47.26,,,,NaN = feature absent (data_description) -> recoded 'None'
+GarageType,feature,categorical,81,0,5.55,6,Attchd,59.59,,,,NaN = feature absent (data_description) -> recoded 'None'
+GarageYrBlt,feature,numeric,81,0,5.55,97,,5.55,1900.0,2010.0,0.0,NaN = no garage; median-imputed + missing-indicator
+GarageFinish,feature,categorical,81,0,5.55,3,Unf,41.44,,,,NaN = feature absent (data_description) -> recoded 'None'
+GarageCars,feature,numeric,0,0,0.0,5,2,56.44,0.0,4.0,5.0,
+GarageArea,feature,numeric,0,0,0.0,441,0,5.55,0.0,1418.0,21.0,
+GarageQual,feature,categorical,81,0,5.55,5,TA,89.79,,,,NaN = feature absent (data_description) -> recoded 'None'
+GarageCond,feature,categorical,81,0,5.55,5,TA,90.82,,,,NaN = feature absent (data_description) -> recoded 'None'
+PavedDrive,feature,categorical,0,0,0.0,3,Y,91.78,,,,
+WoodDeckSF,feature,numeric,0,0,0.0,274,0,52.12,0.0,857.0,32.0,
+OpenPorchSF,feature,numeric,0,0,0.0,202,0,44.93,0.0,547.0,77.0,
+EnclosedPorch,feature,numeric,0,0,0.0,120,0,85.75,0.0,552.0,208.0,
+3SsnPorch,feature,numeric,0,0,0.0,20,0,98.36,0.0,508.0,24.0,
+ScreenPorch,feature,numeric,0,0,0.0,76,0,92.05,0.0,480.0,116.0,
+PoolArea,feature,numeric,0,0,0.0,8,0,99.52,0.0,738.0,7.0,
+PoolQC,feature,categorical,1453,0,99.52,3,,99.52,,,,NaN = feature absent (data_description) -> recoded 'None'
+Fence,feature,categorical,1179,0,80.75,4,,80.75,,,,NaN = feature absent (data_description) -> recoded 'None'
+MiscFeature,feature,categorical,1406,0,96.3,4,,96.3,,,,NaN = feature absent (data_description) -> recoded 'None'
+MiscVal,feature,numeric,0,0,0.0,21,0,96.44,0.0,15500.0,52.0,
+MoSold,feature,numeric,0,0,0.0,12,6,17.33,1.0,12.0,0.0,
+YrSold,feature,numeric,0,0,0.0,5,2009,23.15,2006.0,2010.0,0.0,
+SaleType,feature,categorical,0,0,0.0,9,WD,86.78,,,,
+SaleCondition,feature,categorical,0,0,0.0,6,Normal,82.05,,,,
+SalePrice,target,numeric,0,0,0.0,663,140000,1.37,34900.0,755000.0,61.0,target; right-skewed -> log1p

@@ -1,0 +1,12 @@
+\begin{tabular}{llrrrrr}
+\toprule
+experiment & procedure & cv_macro_f1 & cv_roc_auc & cv_pr_auc & val_roc_auc & val_pr_auc \\
+\midrule
+E1 preprocessing fitted on all rows & VALID (inside folds) & 0.640 & 0.785 & 0.452 & NaN & NaN \\
+E1 preprocessing fitted on all rows & INVALID (before CV) & 0.640 & 0.785 & 0.452 & NaN & NaN \\
+E2 feature selection on all rows & VALID (inside folds) & 0.697 & 0.749 & 0.774 & 0.764 & 0.385 \\
+E2 feature selection on all rows & INVALID (before CV) & 0.733 & 0.803 & 0.822 & 0.764 & 0.385 \\
+E3 post-outcome feature 'duration' & VALID (duration dropped) & 0.640 & 0.785 & 0.452 & 0.802 & 0.452 \\
+E3 post-outcome feature 'duration' & INVALID (duration used) & 0.734 & 0.935 & 0.599 & 0.935 & 0.601 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,7 @@
+model,label,share_of_random_weightings
+logreg,Logistic Regression,0.0894
+nb_gauss,Naive Bayes (Gaussian),0.5037
+dt,Decision Tree,0.3868
+rf,Random Forest,0.0193
+ada,AdaBoost,0.0008
+gb,Gradient Boosting,0.0

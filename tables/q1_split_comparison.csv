@@ -1,0 +1,7 @@
+method,partition,mean,std,max
+random,test,0.242,0.171,0.824
+random,train,0.1,0.071,0.399
+random,val,0.24,0.19,1.12
+stratified,test,0.001,0.0,0.001
+stratified,train,0.001,0.0,0.001
+stratified,val,0.003,0.0,0.003

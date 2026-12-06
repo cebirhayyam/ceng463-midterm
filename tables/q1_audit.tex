@@ -1,0 +1,27 @@
+\begin{tabular}{lllrrrrlrrrrll}
+\toprule
+column & role & type & n_nan & n_unknown_token & pct_missing_total & n_unique & top_value & top_value_pct & min & max & n_iqr_outliers & note & auto_flags \\
+\midrule
+age & feature & numeric & 0 & 0 & 0.00 & 78 & 31 & 4.73 & 17.00 & 98.00 & 469.00 &  &  \\
+job & feature & categorical & 0 & 330 & 0.80 & 12 & admin. & 25.30 & NaN & NaN & NaN &  & has missing/unknown \\
+marital & feature & categorical & 0 & 80 & 0.19 & 4 & married & 60.52 & NaN & NaN & NaN &  & has missing/unknown \\
+education & feature & categorical & 0 & 1731 & 4.20 & 8 & university.degree & 29.54 & NaN & NaN & NaN &  & has missing/unknown \\
+default & feature & categorical & 0 & 8597 & 20.87 & 3 & no & 79.12 & NaN & NaN & NaN &  & has missing/unknown \\
+housing & feature & categorical & 0 & 990 & 2.40 & 3 & yes & 52.38 & NaN & NaN & NaN &  & has missing/unknown \\
+loan & feature & categorical & 0 & 990 & 2.40 & 3 & no & 82.43 & NaN & NaN & NaN &  & has missing/unknown \\
+contact & feature & categorical & 0 & 0 & 0.00 & 2 & cellular & 63.47 & NaN & NaN & NaN &  &  \\
+month & feature & categorical & 0 & 0 & 0.00 & 10 & may & 33.43 & NaN & NaN & NaN &  &  \\
+day_of_week & feature & categorical & 0 & 0 & 0.00 & 5 & thu & 20.94 & NaN & NaN & NaN &  &  \\
+duration & feature & numeric & 0 & 0 & 0.00 & 1544 & 85 & 0.41 & 0.00 & 4918.00 & 2963.00 & LEAKAGE: known only after the call ends -> excluded from valid models &  \\
+campaign & feature & numeric & 0 & 0 & 0.00 & 42 & 1 & 42.83 & 1.00 & 56.00 & 2406.00 &  &  \\
+pdays & feature & numeric & 0 & 0 & 0.00 & 27 & 999 & 96.32 & 0.00 & 999.00 & 1515.00 & 999 = client not previously contacted (sentinel, not a real number of days) & near-constant; possible sentinel at max \\
+previous & feature & numeric & 0 & 0 & 0.00 & 8 & 0 & 86.34 & 0.00 & 7.00 & 5625.00 &  &  \\
+poutcome & feature & categorical & 0 & 0 & 0.00 & 3 & nonexistent & 86.34 & NaN & NaN & NaN &  &  \\
+emp.var.rate & feature & numeric & 0 & 0 & 0.00 & 10 & 1.40 & 39.41 & -3.40 & 1.40 & 0.00 &  &  \\
+cons.price.idx & feature & numeric & 0 & 0 & 0.00 & 26 & 93.99 & 18.85 & 92.20 & 94.77 & 0.00 &  &  \\
+cons.conf.idx & feature & numeric & 0 & 0 & 0.00 & 26 & -36.40 & 18.85 & -50.80 & -26.90 & 447.00 &  &  \\
+euribor3m & feature & numeric & 0 & 0 & 0.00 & 316 & 4.86 & 6.96 & 0.63 & 5.04 & 0.00 &  &  \\
+nr.employed & feature & numeric & 0 & 0 & 0.00 & 11 & 5228.10 & 39.41 & 4963.60 & 5228.10 & 0.00 &  &  \\
+y & target & categorical & 0 & 0 & 0.00 & 2 & no & 88.73 & NaN & NaN & NaN &  &  \\
+\bottomrule
+\end{tabular}

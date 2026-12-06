@@ -1,0 +1,22 @@
+column,role,type,n_nan,n_unknown_token,pct_missing_total,n_unique,top_value,top_value_pct,min,max,n_iqr_outliers,note,auto_flags
+age,feature,numeric,0,0,0.0,78,31,4.73,17.0,98.0,469.0,,
+job,feature,categorical,0,330,0.8,12,admin.,25.3,,,,,has missing/unknown
+marital,feature,categorical,0,80,0.19,4,married,60.52,,,,,has missing/unknown
+education,feature,categorical,0,1731,4.2,8,university.degree,29.54,,,,,has missing/unknown
+default,feature,categorical,0,8597,20.87,3,no,79.12,,,,,has missing/unknown
+housing,feature,categorical,0,990,2.4,3,yes,52.38,,,,,has missing/unknown
+loan,feature,categorical,0,990,2.4,3,no,82.43,,,,,has missing/unknown
+contact,feature,categorical,0,0,0.0,2,cellular,63.47,,,,,
+month,feature,categorical,0,0,0.0,10,may,33.43,,,,,
+day_of_week,feature,categorical,0,0,0.0,5,thu,20.94,,,,,
+duration,feature,numeric,0,0,0.0,1544,85,0.41,0.0,4918.0,2963.0,LEAKAGE: known only after the call ends -> excluded from valid models,
+campaign,feature,numeric,0,0,0.0,42,1,42.83,1.0,56.0,2406.0,,
+pdays,feature,numeric,0,0,0.0,27,999,96.32,0.0,999.0,1515.0,"999 = client not previously contacted (sentinel, not a real number of days)",near-constant; possible sentinel at max
+previous,feature,numeric,0,0,0.0,8,0,86.34,0.0,7.0,5625.0,,
+poutcome,feature,categorical,0,0,0.0,3,nonexistent,86.34,,,,,
+emp.var.rate,feature,numeric,0,0,0.0,10,1.4,39.41,-3.4,1.4,0.0,,
+cons.price.idx,feature,numeric,0,0,0.0,26,93.994,18.85,92.201,94.767,0.0,,
+cons.conf.idx,feature,numeric,0,0,0.0,26,-36.4,18.85,-50.8,-26.9,447.0,,
+euribor3m,feature,numeric,0,0,0.0,316,4.857,6.96,0.634,5.045,0.0,,
+nr.employed,feature,numeric,0,0,0.0,11,5228.1,39.41,4963.6,5228.1,0.0,,
+y,target,categorical,0,0,0.0,2,no,88.73,,,,,

@@ -1,0 +1,22 @@
+|--- nr.employed <= 5087.65
+|   |--- pdays <= 16.50
+|   |   |--- campaign <= 7.50
+|   |   |   |--- weights: [121.15, 2321.36] class: 1
+|   |   |--- campaign >  7.50
+|   |   |   |--- weights: [1.13, 0.00] class: 0
+|   |--- pdays >  16.50
+|   |   |--- contact_cellular <= 0.50
+|   |   |   |--- weights: [153.27, 359.52] class: 1
+|   |   |--- contact_cellular >  0.50
+|   |   |   |--- weights: [666.03, 3195.76] class: 1
+|--- nr.employed >  5087.65
+|   |--- cons.conf.idx <= -46.65
+|   |   |--- euribor3m <= 1.53
+|   |   |   |--- weights: [693.64, 1131.83] class: 1
+|   |   |--- euribor3m >  1.53
+|   |   |   |--- weights: [40.57, 306.26] class: 1
+|   |--- cons.conf.idx >  -46.65
+|   |   |--- cons.price.idx <= 93.96
+|   |   |   |--- weights: [6736.34, 3865.98] class: 0
+|   |   |--- cons.price.idx >  93.96
+|   |   |   |--- weights: [3940.38, 1171.78] class: 0

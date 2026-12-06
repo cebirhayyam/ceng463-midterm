@@ -1,0 +1,5 @@
+feature_a,feature_b,abs_pearson_r
+emp.var.rate,euribor3m,0.9725524406255449
+euribor3m,nr.employed,0.9455247413644402
+emp.var.rate,nr.employed,0.9079682881519259
+emp.var.rate,cons.price.idx,0.776568453879116

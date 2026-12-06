@@ -1,0 +1,18 @@
+{
+  "dummy": {},
+  "logreg": {
+    "model__C": 10,
+    "model__class_weight": "balanced"
+  },
+  "nb_gauss": {
+    "model__var_smoothing": 0.001
+  },
+  "nb_bern": {
+    "model__alpha": 0.001,
+    "prep__num__bin__n_bins": 20
+  },
+  "knn": {
+    "model__n_neighbors": 5,
+    "model__weights": "uniform"
+  }
+}
