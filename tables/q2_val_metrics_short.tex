@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+model & cv_macro_f1 & cv_macro_f1_std & accuracy & balanced_accuracy & macro_f1 & roc_auc & pr_auc & precision_yes & recall_yes & f1_yes \\
+\midrule
+Dummy (majority) & 0.470 & 0.000 & 0.887 & 0.500 & 0.470 & 0.500 & 0.113 & 0.000 & 0.000 & 0.000 \\
+Logistic Regression & 0.678 & 0.014 & 0.835 & 0.745 & 0.682 & 0.802 & 0.447 & 0.365 & 0.629 & 0.462 \\
+Naive Bayes (Gaussian) & 0.673 & 0.009 & 0.854 & 0.678 & 0.664 & 0.773 & 0.346 & 0.377 & 0.452 & 0.411 \\
+Naive Bayes (Bernoulli, binned) & 0.658 & 0.010 & 0.811 & 0.730 & 0.657 & 0.787 & 0.401 & 0.325 & 0.625 & 0.428 \\
+k-NN & 0.654 & 0.008 & 0.890 & 0.627 & 0.656 & 0.725 & 0.315 & 0.526 & 0.287 & 0.371 \\
+\bottomrule
+\end{tabular}

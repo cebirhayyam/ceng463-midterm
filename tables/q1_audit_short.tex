@@ -1,0 +1,27 @@
+\begin{tabular}{llrrrlrrp{5.2cm}}
+\toprule
+column & type & n_unknown & pct_miss & n_unique & top_value & top_pct & n_outl & note \\
+\midrule
+age & numeric & 0 & 0.00 & 78 & 31 & 4.73 & 469.00 &  \\
+job & categorical & 330 & 0.80 & 12 & admin. & 25.30 & -- &  \\
+marital & categorical & 80 & 0.19 & 4 & married & 60.52 & -- &  \\
+education & categorical & 1731 & 4.20 & 8 & university.degree & 29.54 & -- &  \\
+default & categorical & 8597 & 20.87 & 3 & no & 79.12 & -- &  \\
+housing & categorical & 990 & 2.40 & 3 & yes & 52.38 & -- &  \\
+loan & categorical & 990 & 2.40 & 3 & no & 82.43 & -- &  \\
+contact & categorical & 0 & 0.00 & 2 & cellular & 63.47 & -- &  \\
+month & categorical & 0 & 0.00 & 10 & may & 33.43 & -- &  \\
+day_of_week & categorical & 0 & 0.00 & 5 & thu & 20.94 & -- &  \\
+duration & numeric & 0 & 0.00 & 1544 & 85 & 0.41 & 2963.00 & LEAKAGE: known only after the call ends -> excluded from valid models \\
+campaign & numeric & 0 & 0.00 & 42 & 1 & 42.83 & 2406.00 &  \\
+pdays & numeric & 0 & 0.00 & 27 & 999 & 96.32 & 1515.00 & 999 = client not previously contacted (sentinel, not a real number of days) \\
+previous & numeric & 0 & 0.00 & 8 & 0 & 86.34 & 5625.00 &  \\
+poutcome & categorical & 0 & 0.00 & 3 & nonexistent & 86.34 & -- &  \\
+emp.var.rate & numeric & 0 & 0.00 & 10 & 1.4 & 39.41 & 0.00 &  \\
+cons.price.idx & numeric & 0 & 0.00 & 26 & 93.994 & 18.85 & 0.00 &  \\
+cons.conf.idx & numeric & 0 & 0.00 & 26 & -36.4 & 18.85 & 447.00 &  \\
+euribor3m & numeric & 0 & 0.00 & 316 & 4.857 & 6.96 & 0.00 &  \\
+nr.employed & numeric & 0 & 0.00 & 11 & 5228.1 & 39.41 & 0.00 &  \\
+y & categorical & 0 & 0.00 & 2 & no & 88.73 & -- &  \\
+\bottomrule
+\end{tabular}

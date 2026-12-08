@@ -1,0 +1,27 @@
+\begin{tabular}{llrrrp{7.5cm}}
+\toprule
+column & type & n_nan & pct_miss & n_unique & note \\
+\midrule
+MSSubClass & numeric & 0 & 0.00 & 15 & integer code of a category -> treated as categorical \\
+LotFrontage & numeric & 259 & 17.74 & 110 & real missing values (imputed in pipeline) \\
+Alley & categorical & 1369 & 93.77 & 2 & NaN = feature absent (data_description) -> recoded 'None' \\
+MasVnrType & categorical & 8 & 0.55 & 4 &  \\
+MasVnrArea & numeric & 8 & 0.55 & 327 & real missing values (imputed in pipeline) \\
+BsmtQual & categorical & 37 & 2.53 & 4 & NaN = feature absent (data_description) -> recoded 'None' \\
+BsmtCond & categorical & 37 & 2.53 & 4 & NaN = feature absent (data_description) -> recoded 'None' \\
+BsmtExposure & categorical & 38 & 2.60 & 4 & NaN = feature absent (data_description) -> recoded 'None' \\
+BsmtFinType1 & categorical & 37 & 2.53 & 6 & NaN = feature absent (data_description) -> recoded 'None' \\
+BsmtFinType2 & categorical & 38 & 2.60 & 6 & NaN = feature absent (data_description) -> recoded 'None' \\
+Electrical & categorical & 1 & 0.07 & 5 & 1 real missing value (mode-imputed) \\
+FireplaceQu & categorical & 690 & 47.26 & 5 & NaN = feature absent (data_description) -> recoded 'None' \\
+GarageType & categorical & 81 & 5.55 & 6 & NaN = feature absent (data_description) -> recoded 'None' \\
+GarageYrBlt & numeric & 81 & 5.55 & 97 & NaN = no garage; median-imputed + missing-indicator \\
+GarageFinish & categorical & 81 & 5.55 & 3 & NaN = feature absent (data_description) -> recoded 'None' \\
+GarageQual & categorical & 81 & 5.55 & 5 & NaN = feature absent (data_description) -> recoded 'None' \\
+GarageCond & categorical & 81 & 5.55 & 5 & NaN = feature absent (data_description) -> recoded 'None' \\
+PoolQC & categorical & 1453 & 99.52 & 3 & NaN = feature absent (data_description) -> recoded 'None' \\
+Fence & categorical & 1179 & 80.75 & 4 & NaN = feature absent (data_description) -> recoded 'None' \\
+MiscFeature & categorical & 1406 & 96.30 & 4 & NaN = feature absent (data_description) -> recoded 'None' \\
+SalePrice & numeric & 0 & 0.00 & 663 & target; right-skewed -> log1p \\
+\bottomrule
+\end{tabular}
